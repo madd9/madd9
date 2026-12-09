@@ -32,3 +32,4 @@ contributions  3 (last 12 months)
 
 <a href="https://discord.com/users/993558869542436958">Discord</a>
 <a href="https://github.com/madd9">GitHub</a>
+<a href="https://www.instagram.com/madhrall">Instagram</a>
