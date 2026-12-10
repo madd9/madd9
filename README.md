@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="Black And White Pixel Art GIF by Marcus Jones.gif" width="100%">
+  <img src="sonamy.gif" width="100%">
 </p>
 
 ### `~ $ whoami`
