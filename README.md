@@ -2,10 +2,6 @@
   <img src="1604253_ioruko_persona-5-nintendo-game-boy-edition.gif" width="100%">
 </p>
 
-<p align="center">
-  <img src="sonamy.gif" width="50%">
-</p>
-
 ### `~ $ whoami`
 
 ```text
@@ -40,3 +36,7 @@ contributions  3 (last 12 months)
 
 <a href="https://discord.com/users/993558869542436958">Discord</a>
 <a href="https://www.instagram.com/madhrall">Instagram</a>
+
+<p align="center">
+  <img src="sonamy.gif" width="100%">
+</p>
