@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="sonamy.gif" width="100%">
+  <img src="7128.gif" width="100%">
 </p>
 
 ### `~ $ whoami`
