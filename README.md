@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="sonamy.gif" width="100%">
+  <img src="1604253_ioruko_persona-5-nintendo-game-boy-edition.gif" width="100%">
 </p>
 
 ### `~ $ whoami`
