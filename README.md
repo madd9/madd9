@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="te-amo.gif" alt="Sonic and Amy pixel art - te amo" width="100%">
+</p>
+
 ### `~ $ whoami`
 
 ```text
