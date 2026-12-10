@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="sonamy.gif" width="100%">
+  <img src="sonamy.gif" width="50%">
 </p>
 
 ### `~ $ whoami`
