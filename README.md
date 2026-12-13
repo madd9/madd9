@@ -5,7 +5,7 @@
 ### `~ $ whoami`
 
 ```text
-Ibrahim, A.R. — Hollow Community
+Ibrahim, A.R. — Hollow Syndicate Comrade
 ```
 
 ### `~ $ ls projects --sort=stars`
