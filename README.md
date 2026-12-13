@@ -5,7 +5,7 @@
 ### `~ $ whoami`
 
 ```text
-Ibrahim, A.R. — Hollow Syndicate
+Ahmadinejad R. Ibrahim — Hollow Syndicate
 ```
 
 ### `~ $ ls projects --sort=stars`
