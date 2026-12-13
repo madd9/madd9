@@ -38,5 +38,5 @@ contributions  3 (last 12 months)
 <a href="https://www.instagram.com/madhrall">Instagram</a>
 
 <p align="center">
-  <img src="sonamy.gif" width="100%">
+  <img src="makesweet-jmf71v.gif" width="100%">
 </p>
