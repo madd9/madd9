@@ -5,7 +5,7 @@
 ### `~ $ whoami`
 
 ```text
-Ahmadinejad R. Ibrahim — Hollow Comrade
+Ahmadinejad R. Ibrahim — Hollow Crew
 ```
 
 ### `~ $ ls projects --sort=stars`
