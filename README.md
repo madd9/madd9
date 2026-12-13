@@ -5,7 +5,7 @@
 ### `~ $ whoami`
 
 ```text
-madd9 — open-source maintainer
+madd9 — Hollow Comrade
 ```
 
 ### `~ $ ls projects --sort=stars`
