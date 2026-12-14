@@ -4,7 +4,7 @@
 
 ### `~ $ whoami`
 
-<pre>Ahmadinejad R. Ibrahim — Hollow Community <img src="291071532_578820213606251_453051869900645400_n.jpg" height="16" align="absmiddle" alt="Hollow Community"></pre>
+<pre>Ibrahim, A.R. — Hollow Community <img src="hollow.jpg" height="16" align="absmiddle" alt="Hollow Community"></pre>
 
 ### `~ $ ls projects --sort=stars`
 
