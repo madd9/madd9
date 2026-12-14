@@ -1,10 +1,10 @@
 <p align="center">
-  <img src="persona5.gif" width="100%">
+  <img src="assets/persona5.gif" width="100%">
 </p>
 
 ### `~ $ whoami`
 
-<pre>Ibrahim, A.R. — Hollow Community <img src="hollow.jpg" height="16" align="absmiddle" alt="Hollow Community"></pre>
+<pre>Ibrahim, A.R. — Hollow Community <img src="assets/hollow.jpg" height="16" align="absmiddle" alt="Hollow Community"></pre>
 
 ### `~ $ ls projects --sort=stars`
 
@@ -36,5 +36,5 @@ contributions  3 (last 12 months)
 <a href="https://www.instagram.com/madhrall">Instagram</a>
 
 <p align="center">
-  <img src="sonamy.gif" width="100%">
+  <img src="assets/sonamy.gif" width="100%">
 </p>
