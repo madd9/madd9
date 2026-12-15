@@ -4,7 +4,7 @@
 
 ### `~ $ whoami`
 
-<pre>Ibrahim, A.R. ⛧ Hollow Community <img src="assets/hollow.jpg" height="16" align="absmiddle" alt="Hollow Community"></pre>
+<pre>Ibrahim, A.R. ✦ Hollow Community <img src="assets/hollow.jpg" height="16" align="absmiddle" alt="Hollow Community"></pre>
 
 ### `~ $ ls projects --sort=stars`
 
